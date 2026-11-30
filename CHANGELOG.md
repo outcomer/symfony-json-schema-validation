@@ -5,6 +5,19 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Fixed
+- Redoc's `latest` standalone bundle now ships as an ES module and requires `type="module"` on its `<script>` tag; updated the `/api-docs` example in the OpenAPI integration guide
+
+## [4.0.1] - 2026-09-02
+
+### Fixed
+- README `#[MapRequest]` example used `schemas/user-create.json`; corrected to `user-create.json` (the path is relative to the registered schema directory, not including it)
+
+### Documentation
+- Clarified in the installation guide that `schemas` defaults to an empty list - without at least one entry, no schema directory is registered and every `#[MapRequest]` call fails with "Schema directory is not registered"
+
 ## [4.0.0] - 2026-09-02
 
 ### Added
